@@ -36,42 +36,8 @@ export const PROJECTS = [
     ],
   },
   {
-    slug: "gym-website",
-    index: "02",
-    title: "Gym Website",
-    tagline: "High-energy fitness & membership web experience",
-    category: "Frontend",
-    year: "2026",
-    status: "Completed",
-    role: "Frontend Developer & UI Designer",
-    summary:
-      "A modern, responsive gym and fitness website built to showcase training programs, membership tiers, class schedules, and trainer profiles with bold motion and clear conversion paths.",
-    tech: ["React", "Tailwind CSS", "JavaScript", "Responsive UI"],
-    artworkTheme: "gym",
-    github: "",
-    demo: "",
-    overview:
-      "Designed to feel kinetic and focused from the first scroll, this gym website transforms typical cluttered fitness templates into an editorial, high-contrast digital storefront that guides visitors smoothly from discovery to trial booking.",
-    challenge:
-      "Most local gym websites overwhelm visitors with dense schedules and weak visual hierarchy. The objective was to deliver athletic energy, crisp program discovery, and effortless mobile usability without sacrificing speed.",
-    approach:
-      "Crafted a strong typographic hierarchy with clear section pacing—hero CTA, structured training programs, interactive membership comparison, weekly schedule highlights, coach spotlights, and a streamlined join/contact section.",
-    highlights: [
-      "Bold editorial hero with focused call-to-action for memberships and free trials",
-      "Structured training program cards (Strength, HIIT, Conditioning, Mobility)",
-      "Clean membership tier layout engineered for quick side-by-side comparison",
-      "Fully responsive grid and tactile hover interactions across mobile, tablet, and desktop",
-    ],
-    deliverables: ["Visual Direction", "Responsive Frontend", "Program & Plan UI", "Interactive States"],
-    metrics: [
-      { label: "Focus", value: "Conversion UX" },
-      { label: "Layout", value: "Mobile-First" },
-      { label: "Status", value: "Live-Ready" },
-    ],
-  },
-  {
     slug: "pcos-planner",
-    index: "03",
+    index: "02",
     title: "PCOS Planner App",
     tagline: "Compassionate daily wellness & routine companion",
     category: "UI/UX",
@@ -105,7 +71,7 @@ export const PROJECTS = [
   },
   {
     slug: "cosmetic-website",
-    index: "04",
+    index: "03",
     title: "Cosmetic Website",
     tagline: "Editorial beauty e-commerce storefront",
     category: "Frontend",
@@ -139,7 +105,7 @@ export const PROJECTS = [
   },
   {
     slug: "photobooth-app",
-    index: "05",
+    index: "04",
     title: "Photobooth App",
     tagline: "Interactive browser-based photo strip & filter studio",
     category: "Frontend",

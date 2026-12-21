@@ -243,7 +243,6 @@ export default function HomePage() {
               <p>
                 My work spans <span className="text-[#F9EDF1]">machine-learning screening tools</span>,{" "}
                 <span className="text-[#F9EDF1]">responsive React storefronts</span>,{" "}
-                <span className="text-[#F9EDF1]">modern fitness web experiences</span>,{" "}
                 <span className="text-[#F9EDF1]">interactive photobooth apps</span>, and{" "}
                 <span className="text-[#F9EDF1]">empathetic UX prototypes</span>—always balancing
                 clarity, accessibility, and subtle craft.
